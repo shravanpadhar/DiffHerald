@@ -61,12 +61,17 @@
      "percentile": null
     },
     {
-     "text": "Groq blocks Python-urllib with a 403. A User-Agent header fixes it.",
+     "text": "Groq blocks Python-urllib with a 403. My client now has to send a User-Agent.",
      "claims": [
       {
        "span": "Groq blocks Python-urllib with a 403",
        "evidenceId": "E3",
        "quote": "Groq blocks Python-urllib with 403"
+      },
+      {
+       "span": "send a User-Agent",
+       "evidenceId": "E3",
+       "quote": "send a User-Agent"
       }
      ],
      "percentile": null
@@ -118,12 +123,17 @@
      "percentile": null
     },
     {
-     "text": "Groq blocks Python-urllib with a 403. A User-Agent header fixes it.",
+     "text": "Groq blocks Python-urllib with a 403. My client now has to send a User-Agent.",
      "claims": [
       {
        "span": "Groq blocks Python-urllib with a 403",
        "evidenceId": "E3",
        "quote": "Groq blocks Python-urllib with 403"
+      },
+      {
+       "span": "send a User-Agent",
+       "evidenceId": "E3",
+       "quote": "send a User-Agent"
       }
      ],
      "percentile": null
@@ -190,12 +200,17 @@
      "percentile": null
     },
     {
-     "text": "Groq blocks Python-urllib with a 403. A User-Agent header fixes it.",
+     "text": "Groq blocks Python-urllib with a 403. My client now has to send a User-Agent.",
      "claims": [
       {
        "span": "Groq blocks Python-urllib with a 403",
        "evidenceId": "E3",
        "quote": "Groq blocks Python-urllib with 403"
+      },
+      {
+       "span": "send a User-Agent",
+       "evidenceId": "E3",
+       "quote": "send a User-Agent"
       }
      ],
      "percentile": null
