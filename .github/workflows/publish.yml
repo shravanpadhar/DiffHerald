@@ -9,6 +9,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    if: vars.SITE_URL != '' # nothing to call before the first deploy
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
