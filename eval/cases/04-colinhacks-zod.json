@@ -1,0 +1,72 @@
+{
+ "id": "04",
+ "kind": "real",
+ "source": "colinhacks/zod",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "43ef1883df72bf73116cd49c5f9e5be057a6ced1",
+   "url": "https://github.com/colinhacks/zod/commit/43ef1883df72bf73116cd49c5f9e5be057a6ced1",
+   "text": "feat(v4): add z.serialize() and z.deserialize() (#6828)\n\nSerializes a schema to JSON that mirrors its def, and rebuilds it with the\nclassic or mini classes. Strict by default, with `strict: false` to drop\nwhat can't be carried; documents carry the writing Zod version as `$zod`.\n\n\nRefs #6563.",
+   "happenedAt": "2026-12-23T20:06:38Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "03e2223d5bdf5c0ff97d2eeb59ce9aa608d10c4a",
+   "url": "https://github.com/colinhacks/zod/commit/03e2223d5bdf5c0ff97d2eeb59ce9aa608d10c4a",
+   "text": "build: raise the Nub pin to 0.11.6 (#6858)\n\nNub 0.11.6 is the first release that reads `ignore-scripts` from `~/.npmrc`. A pin below it hands every install to the older release, which ignores the setting.\n\nSince 0.10.0 an install fails on a dependency build script nobody has approved or denied. `all",
+   "happenedAt": "2026-12-23T02:03:32Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "a68a1aee7b3b4c189bac19680dd6f0a1ac9e9e9f",
+   "url": "https://github.com/colinhacks/zod/commit/a68a1aee7b3b4c189bac19680dd6f0a1ac9e9e9f",
+   "text": "fix(v4): reject a backslash in a URL's authority (#6848)\n\nz.httpUrl() and z.url({ hostname }) validated the host the WHATWG parser sees in http://example.com\\@127.0.0.1/ (example.com) but returned the original string, which curl and Python's urllib send to 127.0.0.1. Refuse a backslash before the pa",
+   "happenedAt": "2026-12-19T21:59:23Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "80ebcbb5ca662712a500bfbe111cf3ef17fc8ff9",
+   "url": "https://github.com/colinhacks/zod/commit/80ebcbb5ca662712a500bfbe111cf3ef17fc8ff9",
+   "text": "fix(v4): copy a constant .catch() value on every failed parse (#6849)\n\n.catch([...]) and .catch({...}) handed every failed parse the same object, so a mutation leaked into later parses. Shallow-clone it, as .default() already does.",
+   "happenedAt": "2026-12-19T21:59:12Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "e3309646b9165cffa3e0af305d9c01f6167bc2da",
+   "url": "https://github.com/colinhacks/zod/commit/e3309646b9165cffa3e0af305d9c01f6167bc2da",
+   "text": "docs: say what counts as a vulnerability in SECURITY.md (#6831)",
+   "happenedAt": "2026-12-15T01:01:51Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "410dd2641e460c54f039d28460948a62adfcf00e",
+   "url": "https://github.com/colinhacks/zod/commit/410dd2641e460c54f039d28460948a62adfcf00e",
+   "text": "revert(v4): report each union option's full issue list again, undoing #6772 (#6832)\n\nHoisting shared issues out of a failing union let a parent refine run on raw input, overflowed the stack at 125,000 shared issues, dropped the union's own error message, and cost cubic time on recursive unions. The",
+   "happenedAt": "2026-12-15T01:01:45Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "4c2fdb5d3ece6b22f29054d899fd3386b4d226ef",
+   "url": "https://github.com/colinhacks/zod/commit/4c2fdb5d3ece6b22f29054d899fd3386b4d226ef",
+   "text": "perf(v4): collect a failed compiled parse's issues in a second compiled pass (#6836)",
+   "happenedAt": "2026-12-14T20:51:21Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "3202cedf255f9cb1df1b790ae481b8aa04009813",
+   "url": "https://github.com/colinhacks/zod/commit/3202cedf255f9cb1df1b790ae481b8aa04009813",
+   "text": "fix(v4): keep validate's when checks off unfinished values, and order tuple issues by path (#6815)\n\nA container `z.validate` stops early now marks its value unfinished, so a `.refine(fn, { when })` never runs on its half-built value; validate used to throw there where safeParse returned an issue. Th",
+   "happenedAt": "2026-12-14T08:01:29Z"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "02",
+ "kind": "real",
+ "source": "astral-sh/uv",
+ "licence": "MIT OR Apache-2.0",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "26bb5c78b06c26b55bf29f766eeb5ab703ad0f1d",
+   "url": "https://github.com/astral-sh/uv/commit/26bb5c78b06c26b55bf29f766eeb5ab703ad0f1d",
+   "text": "Publish test inventory changes as a PR artifact (#24196)\n\n<details>\n<summary>Automated notes</summary>\n\nRestore [test inventory\nreporting](https://github.com/astral-sh/uv/pull/18927#issuecomment-4625452376)\nas a Markdown PR artifact. After successful PR CI, the bot updates\n`uv-test-inventory` by nam",
+   "happenedAt": "2026-12-24T03:58:52Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "9ff8b71ee2e22c97cb75874c1c2f0b62ad587b96",
+   "url": "https://github.com/astral-sh/uv/commit/9ff8b71ee2e22c97cb75874c1c2f0b62ad587b96",
+   "text": "SECURITY: clairfy, tweak layout (#24210)\n\nResource wastage was already implicitly outside of our threat model,\nsince it's a weaker primitive than arbitrary code execution and uv\npresupposes that in many cases. This just makes that explicit.",
+   "happenedAt": "2026-12-24T03:47:53Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "088beee13e32d7c6c15ec163c8df6bda1a120311",
+   "url": "https://github.com/astral-sh/uv/commit/088beee13e32d7c6c15ec163c8df6bda1a120311",
+   "text": "Create cache lock directories asynchronously (#23827)\n\n## Summary\n\nFixes #23747.\n\n`CacheEntry::lock` and `CacheShard::lock` currently create directories\nsynchronously inside async methods. On a slow filesystem, this can block\na Tokio worker during concurrent package downloads or builds.\n\nUse `fs_err",
+   "happenedAt": "2026-12-23T18:17:42Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "b6e048468d2432972f505e74467b86095b26db70",
+   "url": "https://github.com/astral-sh/uv/commit/b6e048468d2432972f505e74467b86095b26db70",
+   "text": "Skip superseded source archive prefetches during resolution (#24163)\n\n## Summary\n\nIn this example, `uv lock` can download both `leaf-1.tar.gz` and\n`leaf-2.tar.gz` even though we only lock `leaf==1`.\n\n```toml\n[project.optional-dependencies]\nengine = [\"leaf>=1\"]\n\n[dependency-groups]\nminimum = [\"leaf==",
+   "happenedAt": "2026-12-23T17:56:47Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "a5cf644bcab9580174a885a584dfa060b97ac1b9",
+   "url": "https://github.com/astral-sh/uv/commit/a5cf644bcab9580174a885a584dfa060b97ac1b9",
+   "text": "Use `sync-pr` for Python release updates (#24199)\n\n<details>\n<summary>Automated notes</summary>\n\nReplace uv’s only use of `peter-evans/create-pull-request` (#23749) with\n`sync-pr` from [astral-sh/github-actions\n2026.12.21](https://github.com/astral-sh/github-actions/releases/tag/2026.12.21).\nThe wor",
+   "happenedAt": "2026-12-23T16:27:40Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "1bd308f6848f211c09685ee8dbc4475e12c3d0e9",
+   "url": "https://github.com/astral-sh/uv/commit/1bd308f6848f211c09685ee8dbc4475e12c3d0e9",
+   "text": "Allow hardlink installs to succeed when replacing the cached file fails (#24201)\n\n## Summary\n\nIn #24191, hundreds of wheels ship the same Sphinx assets. Since we\nstarted sharing identical files across wheels in #23819, the unpacked\nwheels and virtual environments can all count towards the same NTFS",
+   "happenedAt": "2026-12-23T03:00:26Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "785927d651811c3a33d844acb392734cd533593a",
+   "url": "https://github.com/astral-sh/uv/commit/785927d651811c3a33d844acb392734cd533593a",
+   "text": "Remove hardlinked wheel files from the cache in `uv cache prune --ci` (#24198)\n\n## Summary\n\nWith a hardlinked install of NumPy on Linux, `uv cache prune --ci` left\n54 MiB in the cache. With this PR, it leaves 1.5 MiB. We use hardlinks\nby default on Windows, so this comes up when `setup-uv` saves the",
+   "happenedAt": "2026-12-22T19:48:02Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "3211585638db684d919cd8bfcf4fe015b5a7ecf8",
+   "url": "https://github.com/astral-sh/uv/commit/3211585638db684d919cd8bfcf4fe015b5a7ecf8",
+   "text": "Use kebab-case for workflow inputs (#24197)\n\n<details>\n<summary>Automated notes</summary>\n\n**Merge this before deploying the updated Actions dispatcher.**\n\nMove the remaining workflow inputs to kebab-case. The dispatch workflows\naccept both spellings while the worker rolls out and cached policies\nex",
+   "happenedAt": "2026-12-22T19:37:08Z"
+  }
+ ]
+}

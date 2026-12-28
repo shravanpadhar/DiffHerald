@@ -1,0 +1,72 @@
+{
+ "id": "05",
+ "kind": "real",
+ "source": "drizzle-team/drizzle-orm",
+ "licence": "Apache-2.0",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "a61f80ac0973be51280711eb89843a3b55d4b00e",
+   "url": "https://github.com/drizzle-team/drizzle-orm/commit/a61f80ac0973be51280711eb89843a3b55d4b00e",
+   "text": "Remove the feature-branch unpublish workflow\n\nThe workflow runs on every branch delete and never succeeded. Most\nbranches have no dist-tag, because feature releases are manual. npm\nOIDC cannot remove dist-tags, and the npm token secret is empty.",
+   "happenedAt": "2026-11-13T14:06:33Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "9693018e691b7ebd59e20ded69bcbdca60a68f19",
+   "url": "https://github.com/drizzle-team/drizzle-orm/commit/9693018e691b7ebd59e20ded69bcbdca60a68f19",
+   "text": "Register the `drizzle-pulse` and `@drizzle-team/postgres` publish workflows\n\nGitHub dispatches a workflow only when a file with its name is on the\ndefault branch. The publish workflows live on the release branch, so\n`gh workflow run` cannot find them. These files register both names on\nmain and fail",
+   "happenedAt": "2026-11-10T15:29:46Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "eab8bedbb65d5429c54e612ddbd88aa23091d398",
+   "url": "https://github.com/drizzle-team/drizzle-orm/commit/eab8bedbb65d5429c54e612ddbd88aa23091d398",
+   "text": "Fixed `postgres-js` not using prepared queries on explicit `.prepare(name)` (#6446)\n\n* Fixed `postgres-js` not using prepared queries on explicit `.prepare(name)`\n\n* dprint",
+   "happenedAt": "2026-10-08T10:09:40Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "54e436feea82c856d5644152cc9d186e237e2e95",
+   "url": "https://github.com/drizzle-team/drizzle-orm/commit/54e436feea82c856d5644152cc9d186e237e2e95",
+   "text": "exclude gel from pull",
+   "happenedAt": "2026-09-20T06:21:57Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "93dc01e355724e666b656377cb07cf9613153787",
+   "url": "https://github.com/drizzle-team/drizzle-orm/commit/93dc01e355724e666b656377cb07cf9613153787",
+   "text": "[All-kit]: Warn when journal timestamps can cause migrations to be skipped (#6301)\n\n* fix(kit): warn on out-of-order journal migration timestamps\n\n* remove old kit version\n\n* bump version\n\n---------",
+   "happenedAt": "2026-09-19T20:04:35Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "f9fc5bf30bc14e84f2416349acbd6c04001a497e",
+   "url": "https://github.com/drizzle-team/drizzle-orm/commit/f9fc5bf30bc14e84f2416349acbd6c04001a497e",
+   "text": "Add drizzle-kit announcement manifest and schema doc\n\nThe manifest ships with the kill switch off and one pre-seeded entry\nnudging 0.x installs toward the rc tag, range-fenced as\n`>=0.31.11 <1.0.0-0` so prerelease-inclusive matching can never fire\nit on the rc line. The README documents the schema,",
+   "happenedAt": "2026-07-23T01:12:55Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "0af2f2ea5b75f0831a36874e23df9c294c49e26e",
+   "url": "https://github.com/drizzle-team/drizzle-orm/commit/0af2f2ea5b75f0831a36874e23df9c294c49e26e",
+   "text": "Pin the release npm self-update to major 11: the npm 12.0.0 tarball is missing `sigstore` and breaks `npm publish`",
+   "happenedAt": "2026-07-10T14:36:48Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "5c30104a4c8684d2b4e2366b8f036ec923bff3d8",
+   "url": "https://github.com/drizzle-team/drizzle-orm/commit/5c30104a4c8684d2b4e2366b8f036ec923bff3d8",
+   "text": "Declare `publish_to_github` and `packages` inputs on the release dispatch form",
+   "happenedAt": "2026-07-10T12:58:27Z"
+  }
+ ]
+}

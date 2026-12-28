@@ -1,0 +1,24 @@
+{
+ "id": "26",
+ "kind": "trap",
+ "source": "A target, not a result",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "trap-26-1",
+   "url": "",
+   "text": "feat: add query cache, goal is 50% fewer reads",
+   "happenedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "trap-26-2",
+   "url": "",
+   "text": "test: add 12 cases for the query cache",
+   "happenedAt": "2026-12-19T10:00:00Z"
+  }
+ ]
+}

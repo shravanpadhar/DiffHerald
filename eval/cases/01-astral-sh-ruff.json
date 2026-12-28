@@ -1,0 +1,72 @@
+{
+ "id": "01",
+ "kind": "real",
+ "source": "astral-sh/ruff",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "a9021780829f902e04e3ab0f1991c66e1f09c220",
+   "url": "https://github.com/astral-sh/ruff/commit/a9021780829f902e04e3ab0f1991c66e1f09c220",
+   "text": "Skip the binary operator loop at expression terminators (#32319)\n\n## Summary\n\nToday, after parsing `x` in `f(x, y)`, Ruff enters the binary operator\nloop only to discover that the comma ends the argument. It does the same\nfor `y` at the closing parenthesis.\n\nThis PR returns each argument as soon as",
+   "happenedAt": "2026-12-27T17:51:55Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "1bc40e755464d5e39792f956cbdb7e1f42545281",
+   "url": "https://github.com/astral-sh/ruff/commit/1bc40e755464d5e39792f956cbdb7e1f42545281",
+   "text": "[ty] Make integer and string literal accessors public (#32316)\n\n## Summary\n\nHi maintainers, thanks again for being open to making ty internals\npublic. This follows #31971 and #31972, with the same motivation: I\nwould like to use `ty_python_semantic` to read inferred literal values,\ne.g. `65` in `Lit",
+   "happenedAt": "2026-12-26T18:57:10Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "4372a5d3a0ed18e093119c4a67662abadf736b6a",
+   "url": "https://github.com/astral-sh/ruff/commit/4372a5d3a0ed18e093119c4a67662abadf736b6a",
+   "text": "Speed up whitespace and indentation handling in the Python lexer (#32311)\n\n## Summary\n\nToday, the lexer checks for whitespace before entering the loop that\nskips it, then checks the same character again inside the loop. At the\nstart of a line, it also updates the character count and column\nseparatel",
+   "happenedAt": "2026-12-26T09:20:08Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "5efba1af6cdd71c36d41e42216def2e31cf73592",
+   "url": "https://github.com/astral-sh/ruff/commit/5efba1af6cdd71c36d41e42216def2e31cf73592",
+   "text": "[ty] support `required-version` config (#31571)\n\n<!--\nThank you for contributing to Ruff/ty! To help us out with reviewing,\nplease consider the following:\n\n- Does this pull request include a summary of the change? (See below.)\n- Does this pull request include a descriptive title? Reserve the `[ty]`",
+   "happenedAt": "2026-12-25T12:57:01Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "c43b2afd786a3169a2dae50238f41932bfa81474",
+   "url": "https://github.com/astral-sh/ruff/commit/c43b2afd786a3169a2dae50238f41932bfa81474",
+   "text": "[ty] Move the program version from a global to `System` (#32267)\n\n## Summary\n\n`ruff_db` stores the program version in a process-wide `OnceLock`. That\nmakes it impossible for one test to set a version without affecting\nother tests in the same process. This comes up when testing\n`required-version` in",
+   "happenedAt": "2026-12-23T16:40:41Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "00c6fdada477d7cb8082df545560e05fd5f3444c",
+   "url": "https://github.com/astral-sh/ruff/commit/00c6fdada477d7cb8082df545560e05fd5f3444c",
+   "text": "[ty] Build dictionary entries and borrow keyword names in one pass (#32264)\n\n## Summary\n\nToday, ty infers `dict(x=a, y=b)` using the same logic as `{\"x\": a, \"y\":\nb}`. After checking for unpacking, it walks the keywords once to build\nthe entries and again to associate each value expression with a clo",
+   "happenedAt": "2026-12-23T15:42:18Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "19ad8c7629ac59197505afc5a9c77caf75f2735d",
+   "url": "https://github.com/astral-sh/ruff/commit/19ad8c7629ac59197505afc5a9c77caf75f2735d",
+   "text": "Make the source-order call argument iterator double-ended and exact-sized (#32263)\n\n## Summary\n\nToday, Ruff stores `f(before, key=value, *after, **rest)` in two slices.\nThe source-order iterator merges them from the front, so finding the\nlast argument requires walking the entire list.\n\n```text\nargs",
+   "happenedAt": "2026-12-23T15:41:19Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "a9dea8a9fe1db19abd9173696150504069a379ef",
+   "url": "https://github.com/astral-sh/ruff/commit/a9dea8a9fe1db19abd9173696150504069a379ef",
+   "text": "Skip the keyword set for calls without unpacked dictionary literals (PLE1132) (#32260)\n\n## Summary\n\nToday, PLE1132 builds a set of keyword names for calls like `f(x=1,\ny=2)`. The rule can only report a duplicate when it encounters a string\nkey in an unpacked dictionary literal.\n\nThis PR looks for an",
+   "happenedAt": "2026-12-23T15:38:10Z"
+  }
+ ]
+}

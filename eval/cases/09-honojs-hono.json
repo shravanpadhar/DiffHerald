@@ -1,0 +1,72 @@
+{
+ "id": "09",
+ "kind": "real",
+ "source": "honojs/hono",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "e5918fd32b515eae9fdc6660b2213e301ff51aaf",
+   "url": "https://github.com/honojs/hono/commit/e5918fd32b515eae9fdc6660b2213e301ff51aaf",
+   "text": "chore(adapters): release @hono/aws-lambda@1.0.4",
+   "happenedAt": "2026-12-26T04:09:30Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "602ee7762c7fe2e1152a64ab963fdd38f190c0a7",
+   "url": "https://github.com/honojs/hono/commit/602ee7762c7fe2e1152a64ab963fdd38f190c0a7",
+   "text": "chore(adapters): release @hono/deno@1.0.6",
+   "happenedAt": "2026-12-22T09:27:10Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "44e6245746d7b513e32df3be223997923a35cf14",
+   "url": "https://github.com/honojs/hono/commit/44e6245746d7b513e32df3be223997923a35cf14",
+   "text": "chore(adapters): release @hono/bun@1.0.3",
+   "happenedAt": "2026-12-22T09:27:05Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "315b8f3d9f7618a44154664e2a78b7c313f596fa",
+   "url": "https://github.com/honojs/hono/commit/315b8f3d9f7618a44154664e2a78b7c313f596fa",
+   "text": "chore(adapters): release @hono/ant@1.0.2",
+   "happenedAt": "2026-12-22T09:27:00Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "aa9467bcdbb4fc82e2b94c12d6d7cf2692c432d6",
+   "url": "https://github.com/honojs/hono/commit/aa9467bcdbb4fc82e2b94c12d6d7cf2692c432d6",
+   "text": "chore(adapters): release @hono/deno@1.0.5",
+   "happenedAt": "2026-12-14T08:46:56Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "0c906aa1e4c7de9a72f77181f7b7ddbe66ed8fe9",
+   "url": "https://github.com/honojs/hono/commit/0c906aa1e4c7de9a72f77181f7b7ddbe66ed8fe9",
+   "text": "chore(adapters): release @hono/ant@1.0.1",
+   "happenedAt": "2026-12-14T08:35:05Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "8dbc02ab9cd4979290198c863ee9de905b69fce3",
+   "url": "https://github.com/honojs/hono/commit/8dbc02ab9cd4979290198c863ee9de905b69fce3",
+   "text": "chore(adapters): release @hono/deno@1.0.4",
+   "happenedAt": "2026-12-14T08:35:02Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "3f592cebbc0762d81bb8ae27ae06ba9603d02740",
+   "url": "https://github.com/honojs/hono/commit/3f592cebbc0762d81bb8ae27ae06ba9603d02740",
+   "text": "chore(adapters): release @hono/bun@1.0.2",
+   "happenedAt": "2026-12-14T08:34:58Z"
+  }
+ ]
+}

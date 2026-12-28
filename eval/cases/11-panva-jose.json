@@ -1,0 +1,72 @@
+{
+ "id": "11",
+ "kind": "real",
+ "source": "panva/jose",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "c7c6a996b2eb16f4c9a0ee51ebc50509a25f00eb",
+   "url": "https://github.com/panva/jose/commit/c7c6a996b2eb16f4c9a0ee51ebc50509a25f00eb",
+   "text": "chore(release): 6.3.1",
+   "happenedAt": "2026-12-08T12:24:16Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "9d25161d94bd03a56e405cacc61980b93066f3e0",
+   "url": "https://github.com/panva/jose/commit/9d25161d94bd03a56e405cacc61980b93066f3e0",
+   "text": "fix: isolate jws and jwe key resolver inputs\n\nKeep parsed headers and payload bytes used for authentication private to\nverification and decryption so resolver changes cannot affect results.",
+   "happenedAt": "2026-12-08T12:20:18Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "1e9daf649ed50f345f41885c841c5acc905607dc",
+   "url": "https://github.com/panva/jose/commit/1e9daf649ed50f345f41885c841c5acc905607dc",
+   "text": "chore: bump packages",
+   "happenedAt": "2026-12-08T08:16:53Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "4798b50b8813b806967fd253d3e6d64a575ed482",
+   "url": "https://github.com/panva/jose/commit/4798b50b8813b806967fd253d3e6d64a575ed482",
+   "text": "chore(release): 6.3.0",
+   "happenedAt": "2026-12-05T09:39:11Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "34a4598635a94b733e2da9f06220907acf36a962",
+   "url": "https://github.com/panva/jose/commit/34a4598635a94b733e2da9f06220907acf36a962",
+   "text": "build: fix post-bump tarball extraction",
+   "happenedAt": "2026-12-05T09:37:21Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "c9cab003e22aebb563b3e8521cf18aee2709c36c",
+   "url": "https://github.com/panva/jose/commit/c9cab003e22aebb563b3e8521cf18aee2709c36c",
+   "text": "feat: add raw public key and seed imports\n\nUse Web Crypto's raw format for elliptic curve public keys and require\na curve for ECDH-ES imports. Use raw-public and raw-seed for ML-DSA keys.",
+   "happenedAt": "2026-12-05T09:22:33Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "4bc88b7930de9f422315455fd6d540a9727d2311",
+   "url": "https://github.com/panva/jose/commit/4bc88b7930de9f422315455fd6d540a9727d2311",
+   "text": "feat: support SHA-3 in JWK thumbprints",
+   "happenedAt": "2026-12-04T10:17:38Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "3270f9c0ccaf159df2b1539f044cf7f1bc2d687c",
+   "url": "https://github.com/panva/jose/commit/3270f9c0ccaf159df2b1539f044cf7f1bc2d687c",
+   "text": "docs: use ML-DSA-44 and AES-256 in examples\n\nUse ML-DSA-44 in signing, verification, and key examples. Show two\nsignatures in General JWS and pin ML-DSA-44 in the JWKS examples.\nUse A256CBC-HS512 in the JWT encryption and decryption examples.",
+   "happenedAt": "2026-12-05T09:14:58Z"
+  }
+ ]
+}

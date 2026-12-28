@@ -1,0 +1,72 @@
+{
+ "id": "12",
+ "kind": "real",
+ "source": "prettier/prettier",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "63e44b6547cd17eef21bf5c5e6c907e018cb3396",
+   "url": "https://github.com/prettier/prettier/commit/63e44b6547cd17eef21bf5c5e6c907e018cb3396",
+   "text": "Fix non-idempotent formatting of multiline grid values (#20858)",
+   "happenedAt": "2026-12-28T10:45:47Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "dad84236441b2e238553975fca4fd84df46f3d58",
+   "url": "https://github.com/prettier/prettier/commit/dad84236441b2e238553975fca4fd84df46f3d58",
+   "text": "Preserve blank lines after trailing comments in GraphQL (#20923)",
+   "happenedAt": "2026-12-28T10:16:59Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "96b401155fdccf5307ba032b6e768c4de69cbbeb",
+   "url": "https://github.com/prettier/prettier/commit/96b401155fdccf5307ba032b6e768c4de69cbbeb",
+   "text": "Preserve newlines after leading CSS value comments (#20633)",
+   "happenedAt": "2026-12-28T10:07:24Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "46461bcc464b028df6e6bde2cbcbf03615f86dfa",
+   "url": "https://github.com/prettier/prettier/commit/46461bcc464b028df6e6bde2cbcbf03615f86dfa",
+   "text": "Print comments before the `|` in GraphQL unions (#20848)",
+   "happenedAt": "2026-12-28T10:05:46Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "8f916e9eb643a5985b07b57f540c5edcd59583c7",
+   "url": "https://github.com/prettier/prettier/commit/8f916e9eb643a5985b07b57f540c5edcd59583c7",
+   "text": "Format `.jsonld` files as JSON (#20879)",
+   "happenedAt": "2026-12-28T10:04:06Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "873a63a706b1af0234da6e349b42469bdb40d885",
+   "url": "https://github.com/prettier/prettier/commit/873a63a706b1af0234da6e349b42469bdb40d885",
+   "text": "Format comment-only GraphQL documents (#20919)",
+   "happenedAt": "2026-12-28T09:29:16Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "de63a37cbfc6ed3f87ab56848080846e0c28670c",
+   "url": "https://github.com/prettier/prettier/commit/de63a37cbfc6ed3f87ab56848080846e0c28670c",
+   "text": "Flow: respect existing separator in `ObjectTypeAnnotation` (#20863)",
+   "happenedAt": "2026-12-23T01:45:02Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "089c328c7bd06ee492ee79ffbe312a3cdecce3bb",
+   "url": "https://github.com/prettier/prettier/commit/089c328c7bd06ee492ee79ffbe312a3cdecce3bb",
+   "text": "Fix crash on formatting malformed `@custom-selector` (#20856)",
+   "happenedAt": "2026-12-22T11:37:59Z"
+  }
+ ]
+}

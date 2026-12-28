@@ -1,0 +1,72 @@
+{
+ "id": "08",
+ "kind": "real",
+ "source": "fastify/fastify",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "0d9b07e6d91adb91012ca4dbbb77344404cb6565",
+   "url": "https://github.com/fastify/fastify/commit/0d9b07e6d91adb91012ca4dbbb77344404cb6565",
+   "text": "fix(route): clear onTimeout socket metadata after responses (#7507)",
+   "happenedAt": "2026-12-28T12:18:39Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "afd9d3125b9cbe003da29fe1640f4e2bd2d56e36",
+   "url": "https://github.com/fastify/fastify/commit/afd9d3125b9cbe003da29fe1640f4e2bd2d56e36",
+   "text": "chore: upgrade tstyche to v8 and test TypeScript 6 & 7 (#7495)",
+   "happenedAt": "2026-12-28T08:02:40Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "683453c4734ec0e15e11de66d1ce659a232a9776",
+   "url": "https://github.com/fastify/fastify/commit/683453c4734ec0e15e11de66d1ce659a232a9776",
+   "text": "fix(types): add reusePort to listen options (#7407)",
+   "happenedAt": "2026-12-23T11:44:58Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "41d413b31366ba4c14c2362694ddc245f4aab615",
+   "url": "https://github.com/fastify/fastify/commit/41d413b31366ba4c14c2362694ddc245f4aab615",
+   "text": "fix: throw at startup when function options are not functions (#7465)\n\nThrow `FST_ERR_OPTION_NOT_FN` at startup when `genReqId`, `rewriteUrl`,\nor `childLoggerFactory` is given a truthy non-function value instead of\ncrashing on the first request.\n\n`genReqId` is checked in `reqIdGenFactory` so both th",
+   "happenedAt": "2026-12-23T10:05:29Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "db2299c65b1c78c79b684ae500f659a984454c79",
+   "url": "https://github.com/fastify/fastify/commit/db2299c65b1c78c79b684ae500f659a984454c79",
+   "text": "Bumped 6.0.0-rc.0",
+   "happenedAt": "2026-12-23T09:18:12Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "378a3a8af98e4e21cc8e7e33de3c7bffcef17e3e",
+   "url": "https://github.com/fastify/fastify/commit/378a3a8af98e4e21cc8e7e33de3c7bffcef17e3e",
+   "text": "feat!: fail closed when no response schema matches a 2xx status code (#7389)\n\nCloses #7375\n\nWhen a route declares `schema.response` but none of its keys matches the\nreply status code (no exact code, no `Nxx`, no `default`), the payload\nis serialized with a raw `JSON.stringify`, which bypasses the re",
+   "happenedAt": "2026-12-23T09:14:26Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "ab8e381d074321a957be7bd867b9e0e9f4c0bc63",
+   "url": "https://github.com/fastify/fastify/commit/ab8e381d074321a957be7bd867b9e0e9f4c0bc63",
+   "text": "fix: handle web Response in auto HEAD route (#7139)\n\nFixes #7113\n\nWhen a `GET` handler sends a web `Response`, the auto-exposed `HEAD`\nroute answered `500`. `headRouteOnSendHandler` runs in `onSend`, before\n`onSendEnd` unwraps the `Response`. A `Response` matches neither the\nnode-stream check (`resu",
+   "happenedAt": "2026-12-23T08:37:04Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "f3bb7ac715fcf8d6c25b19a57622f2369497eedc",
+   "url": "https://github.com/fastify/fastify/commit/f3bb7ac715fcf8d6c25b19a57622f2369497eedc",
+   "text": "docs(security): treat invalid header values set by the application as application concerns (#7445)\n\nAdd a threat-model entry for header values that Node.js rejects with\n`ERR_INVALID_CHAR` when application code sets them, through\n`reply.header()`, `reply.headers()`, `reply.redirect()`,\n`reply.trailer",
+   "happenedAt": "2026-12-22T21:16:12Z"
+  }
+ ]
+}

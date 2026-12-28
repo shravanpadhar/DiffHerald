@@ -1,0 +1,43 @@
+name: Evaluation
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Number of cases. Try 2 first, then 30
+        default: "2"
+permissions:
+  contents: read
+concurrency:
+  group: eval
+  cancel-in-progress: false
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Finished cases are kept between runs, so a daily limit only pauses the work.
+      - uses: actions/cache@v4
+        with:
+          path: eval/.partial.json
+          key: eval-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: eval-
+      - run: npm run eval
+        env:
+          LIMIT: ${{ inputs.limit }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          include-hidden-files: true
+          path: |
+            eval/results.json
+            eval/labels.csv
+            eval/labels-key.json
+            eval/.partial.json

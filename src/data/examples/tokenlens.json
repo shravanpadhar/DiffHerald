@@ -1,0 +1,224 @@
+{
+ "id": "example-tokenlens",
+ "repo": "shravanpadhar/Tokenlens",
+ "state": "done",
+ "errorCode": null,
+ "skippedCount": 0,
+ "createdAt": "2026-12-28T00:00:00.000Z",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "66a621a696f3a5b8637f4bdc375a16d28677d53f",
+   "url": "https://github.com/shravanpadhar/Tokenlens/commit/66a621a696f3a5b8637f4bdc375a16d28677d53f",
+   "text": "phase 4: real tokenizer and findings from Kaggle notebook 01\n\n- 8,192-token tokenizer trained on 7.0 MB WikiText-103 + 2.0 MB Hindi Wikipedia + 1.0 MB stdlib code\n- optimized trainer x21.1 faster than naive (identical merges); exact round trips\n- figures, og-image, data sources and licences\n- render",
+   "happenedAt": "2026-12-11T17:47:19Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "f295731843540a1ab994e05b711e1d06bb60dad8",
+   "url": "https://github.com/shravanpadhar/Tokenlens/commit/f295731843540a1ab994e05b711e1d06bb60dad8",
+   "text": "notebook 01: robust dataset discovery; add Kaggle step-by-step guide\n\n- group /kaggle/input files per dataset and label by script\n- skip blank leading rows (WikiText), accept many small .txt files and unknown CSV/Parquet columns\n- EN_DIR / HI_DIR overrides; prefer train files",
+   "happenedAt": "2026-12-11T14:56:13Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "325614913b89a2cd24925d3b4df6adb2a6b18e0b",
+   "url": "https://github.com/shravanpadhar/Tokenlens/commit/325614913b89a2cd24925d3b4df6adb2a6b18e0b",
+   "text": "ai client: send a User-Agent (Groq blocks Python-urllib with 403); show error text; notebook 02 stops after 5 failures in a row",
+   "happenedAt": "2026-12-12T01:13:53Z"
+  }
+ ],
+ "drafts": [
+  {
+   "id": "example-tokenlens-x",
+   "channel": "x",
+   "text": "My optimized tokenizer trainer runs x21.1 faster than the naive one, and both produce identical merges.\n\nIt trained an 8,192-token tokenizer on 7.0 MB of WikiText-103, 2.0 MB of Hindi Wikipedia and 1.0 MB of stdlib code.",
+   "claims": [
+    {
+     "span": "x21.1 faster than the naive one, and both produce identical merges",
+     "evidenceId": "E1",
+     "quote": "optimized trainer x21.1 faster than naive (identical merges)"
+    },
+    {
+     "span": "8,192-token tokenizer on 7.0 MB of WikiText-103, 2.0 MB of Hindi Wikipedia and 1.0 MB of stdlib code",
+     "evidenceId": "E1",
+     "quote": "8,192-token tokenizer trained on 7.0 MB WikiText-103 + 2.0 MB Hindi Wikipedia + 1.0 MB stdlib code"
+    }
+   ],
+   "hooks": [
+    {
+     "text": "x21.1 faster, identical merges: my tokenizer trainer against the naive one.",
+     "claims": [
+      {
+       "span": "x21.1 faster, identical merges",
+       "evidenceId": "E1",
+       "quote": "optimized trainer x21.1 faster than naive (identical merges)"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "Groq blocks Python-urllib with a 403. A User-Agent header fixes it.",
+     "claims": [
+      {
+       "span": "Groq blocks Python-urllib with a 403",
+       "evidenceId": "E3",
+       "quote": "Groq blocks Python-urllib with 403"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "I trained a tokenizer on English, Hindi and Python in one go.",
+     "claims": [
+      {
+       "span": "trained a tokenizer on English, Hindi and Python",
+       "evidenceId": "E1",
+       "quote": "8,192-token tokenizer trained on 7.0 MB WikiText-103 + 2.0 MB Hindi Wikipedia + 1.0 MB stdlib code"
+      }
+     ],
+     "percentile": null
+    }
+   ],
+   "hookPercentile": null,
+   "problems": [],
+   "status": "draft",
+   "version": 1,
+   "scheduledFor": null
+  },
+  {
+   "id": "example-tokenlens-bluesky",
+   "channel": "bluesky",
+   "text": "My optimized tokenizer trainer runs x21.1 faster than the naive one, and both produce identical merges.\n\nThe result: an 8,192-token tokenizer on 7.0 MB of WikiText-103, 2.0 MB of Hindi Wikipedia and 1.0 MB of stdlib code.",
+   "claims": [
+    {
+     "span": "x21.1 faster than the naive one, and both produce identical merges",
+     "evidenceId": "E1",
+     "quote": "optimized trainer x21.1 faster than naive (identical merges)"
+    },
+    {
+     "span": "8,192-token tokenizer on 7.0 MB of WikiText-103, 2.0 MB of Hindi Wikipedia and 1.0 MB of stdlib code",
+     "evidenceId": "E1",
+     "quote": "8,192-token tokenizer trained on 7.0 MB WikiText-103 + 2.0 MB Hindi Wikipedia + 1.0 MB stdlib code"
+    }
+   ],
+   "hooks": [
+    {
+     "text": "x21.1 faster, identical merges: my tokenizer trainer against the naive one.",
+     "claims": [
+      {
+       "span": "x21.1 faster, identical merges",
+       "evidenceId": "E1",
+       "quote": "optimized trainer x21.1 faster than naive (identical merges)"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "Groq blocks Python-urllib with a 403. A User-Agent header fixes it.",
+     "claims": [
+      {
+       "span": "Groq blocks Python-urllib with a 403",
+       "evidenceId": "E3",
+       "quote": "Groq blocks Python-urllib with 403"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "I trained a tokenizer on English, Hindi and Python in one go.",
+     "claims": [
+      {
+       "span": "trained a tokenizer on English, Hindi and Python",
+       "evidenceId": "E1",
+       "quote": "8,192-token tokenizer trained on 7.0 MB WikiText-103 + 2.0 MB Hindi Wikipedia + 1.0 MB stdlib code"
+      }
+     ],
+     "percentile": null
+    }
+   ],
+   "hookPercentile": null,
+   "problems": [],
+   "status": "draft",
+   "version": 1,
+   "scheduledFor": null
+  },
+  {
+   "id": "example-tokenlens-linkedin",
+   "channel": "linkedin",
+   "text": "My optimized tokenizer trainer runs x21.1 faster than the naive one, and both produce identical merges.\n\nThat second part matters. A quick trainer that gives different merges is a different tokenizer, so I compare the two before I trust the speed.\n\nI used it to train an 8,192-token tokenizer on 7.0 MB of WikiText-103, 2.0 MB of Hindi Wikipedia and 1.0 MB of stdlib code.\n\nReal data was the untidy part. The notebook had to skip blank leading rows, accept many small text files, and cope with unknown CSV and Parquet columns.\n\nOne more surprise on the way: Groq blocks Python-urllib with a 403, so the client now sends a User-Agent.",
+   "claims": [
+    {
+     "span": "x21.1 faster than the naive one, and both produce identical merges",
+     "evidenceId": "E1",
+     "quote": "optimized trainer x21.1 faster than naive (identical merges)"
+    },
+    {
+     "span": "8,192-token tokenizer on 7.0 MB of WikiText-103, 2.0 MB of Hindi Wikipedia and 1.0 MB of stdlib code",
+     "evidenceId": "E1",
+     "quote": "8,192-token tokenizer trained on 7.0 MB WikiText-103 + 2.0 MB Hindi Wikipedia + 1.0 MB stdlib code"
+    },
+    {
+     "span": "skip blank leading rows, accept many small text files, and cope with unknown CSV and Parquet columns",
+     "evidenceId": "E2",
+     "quote": "skip blank leading rows (WikiText), accept many small .txt files and unknown CSV/Parquet columns"
+    },
+    {
+     "span": "Groq blocks Python-urllib with a 403",
+     "evidenceId": "E3",
+     "quote": "Groq blocks Python-urllib with 403"
+    },
+    {
+     "span": "the client now sends a User-Agent",
+     "evidenceId": "E3",
+     "quote": "ai client: send a User-Agent"
+    }
+   ],
+   "hooks": [
+    {
+     "text": "x21.1 faster, identical merges: my tokenizer trainer against the naive one.",
+     "claims": [
+      {
+       "span": "x21.1 faster, identical merges",
+       "evidenceId": "E1",
+       "quote": "optimized trainer x21.1 faster than naive (identical merges)"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "Groq blocks Python-urllib with a 403. A User-Agent header fixes it.",
+     "claims": [
+      {
+       "span": "Groq blocks Python-urllib with a 403",
+       "evidenceId": "E3",
+       "quote": "Groq blocks Python-urllib with 403"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "I trained a tokenizer on English, Hindi and Python in one go.",
+     "claims": [
+      {
+       "span": "trained a tokenizer on English, Hindi and Python",
+       "evidenceId": "E1",
+       "quote": "8,192-token tokenizer trained on 7.0 MB WikiText-103 + 2.0 MB Hindi Wikipedia + 1.0 MB stdlib code"
+      }
+     ],
+     "percentile": null
+    }
+   ],
+   "hookPercentile": null,
+   "problems": [],
+   "status": "draft",
+   "version": 1,
+   "scheduledFor": null
+  }
+ ],
+ "trace": [],
+ "provenance": "The commits are real. Claude wrote these posts while building this site, so they did not come from a live run and have no trace. Every build checks their receipts again."
+}

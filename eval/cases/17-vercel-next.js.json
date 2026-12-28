@@ -1,0 +1,72 @@
+{
+ "id": "17",
+ "kind": "real",
+ "source": "vercel/next.js",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "a157e976a1d4e84e924461f0683387e2d8d32259",
+   "url": "https://github.com/vercel/next.js/commit/a157e976a1d4e84e924461f0683387e2d8d32259",
+   "text": "docs: clarify Vitest runtime boundary and link E2E guidance (#103954)\n\n### What?\n\nBroadens the App Router runtime note in the Vitest testing guide\n(`docs/01-app/02-guides/testing/vitest.mdx`) to state that Vitest's\njsdom setup runs outside the Next.js bundler and server runtime,\nmentions mocking Nex",
+   "happenedAt": "2026-12-28T09:03:51Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "0bd4bf275078ebcd2e0edbc79207cd692dce1dfb",
+   "url": "https://github.com/vercel/next.js/commit/0bd4bf275078ebcd2e0edbc79207cd692dce1dfb",
+   "text": "Allow supportsResponseStreaming and additional config options in ApiRouteConfig (#103883)\n\n### What?\n\nAllow `supportsResponseStreaming`, `regions`, `env`, and\n`unstable_allowDynamic` on `ApiRouteConfig['config']` in generated\n`.next/types/validator.ts`, and deduplicate the `ApiRouteConfig`\ndefinitio",
+   "happenedAt": "2026-12-28T06:37:18Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "b1c931c457bbd264331bf2104bf81b1531ddb872",
+   "url": "https://github.com/vercel/next.js/commit/b1c931c457bbd264331bf2104bf81b1531ddb872",
+   "text": "Warn in Turbopack when root app/not-found is defined without a root layout (#103886)\n\n### What?\n\nEmit a Turbopack `DirectoryTreeIssue` warning when a root\n`app/not-found.*` file is defined without a root `app/layout.*` or\n`app/global-not-found.*` (and `experimental.globalNotFound` is not\nenabled), g",
+   "happenedAt": "2026-12-27T22:41:01Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "517236e676113805d93a76a5dfbe7c6f314d55be",
+   "url": "https://github.com/vercel/next.js/commit/517236e676113805d93a76a5dfbe7c6f314d55be",
+   "text": "fix(next-codemod): write Yarn resolutions to workspace root package.json (#103891)\n\n### What?\n\nDetect Yarn workspace roots in `@next/codemod`'s `writeOverridesField()`\nand write `resolutions` to the workspace root `package.json` instead of\nthe child workspace `package.json`.\n\n### Why?\n\nIn Yarn 4 mon",
+   "happenedAt": "2026-12-27T21:45:00Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "c2d0a52c940f7ffc9774f5fc1df7776df2b31520",
+   "url": "https://github.com/vercel/next.js/commit/c2d0a52c940f7ffc9774f5fc1df7776df2b31520",
+   "text": "Set cwd and NODE_ENV and fall back safely when next upgrade loads next.config (#103888)\n\n### What?\n\nSet `process.cwd()` to the target app directory and default `NODE_ENV`\nto `'production'` while `next upgrade --agent` loads `next.config.*`,\nand warn + fall back to default settings when `next.config.",
+   "happenedAt": "2026-12-27T21:44:39Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "9ebcacdd201082f292e00239620d1606deffdf01",
+   "url": "https://github.com/vercel/next.js/commit/9ebcacdd201082f292e00239620d1606deffdf01",
+   "text": "fix(next-codemod): report clear error when react is aliased via npm: (#103890)\n\n### What?\n\nDetect `npm:` aliases for `react` (such as `\"react\":\n\"npm:@preact/compat\"`) in `@next/codemod`'s `getInstalledReactVersion()`\nand emit an actionable diagnostic instead of failing with a generic\nmissing-React e",
+   "happenedAt": "2026-12-27T21:44:31Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "c72150133dd6afa2f6ae8fd8592b2db36880d597",
+   "url": "https://github.com/vercel/next.js/commit/c72150133dd6afa2f6ae8fd8592b2db36880d597",
+   "text": "docs: clarify shared element morphs with Partial Prefetching (#103947)\n\n## Summary\n\n[Step 1 of the View Transitions\nguide](https://nextjs.org/docs/app/guides/view-transitions#step-1-morph-a-thumbnail-into-a-hero-image)\nnow shows why a thumbnail may fail to morph on the first visit. With\nPartial Pref",
+   "happenedAt": "2026-12-27T20:56:00Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "908893ad80382fcdbd41291c04e18bc16b192178",
+   "url": "https://github.com/vercel/next.js/commit/908893ad80382fcdbd41291c04e18bc16b192178",
+   "text": "fix(next-codemod): avoid false warning after ESLint flat-config migration (#103892)\n\n### What?\n\nFix `next-lint-to-eslint-cli` emitting a false-negative failure warning\nright after validly migrating a legacy `.eslintrc.*` config into\n`eslint.config.mjs`.\n\n### Why?\n\n`@eslint/migrate-config` emits `exp",
+   "happenedAt": "2026-12-27T20:22:38Z"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "example-store-ops-agent",
+ "repo": "shravanpadhar/store-ops-agent",
+ "state": "done",
+ "errorCode": null,
+ "skippedCount": 0,
+ "createdAt": "2026-12-28T00:00:00.000Z",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "38b57fba76411c70c490c953bed1e8d94d779970",
+   "url": "https://github.com/shravanpadhar/store-ops-agent/commit/38b57fba76411c70c490c953bed1e8d94d779970",
+   "text": "Check numbers in the final answer against tool results",
+   "happenedAt": "2026-12-22T03:35:42Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "21bd3294a75064e316ebf01d14c0bee1678c6cd5",
+   "url": "https://github.com/shravanpadhar/store-ops-agent/commit/21bd3294a75064e316ebf01d14c0bee1678c6cd5",
+   "text": "Add policy rules and an approval-gated executor with read-back",
+   "happenedAt": "2026-12-22T01:21:21Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "85c308f83eb9f1eb39f8f4912df2de4eadeddd0e",
+   "url": "https://github.com/shravanpadhar/store-ops-agent/commit/85c308f83eb9f1eb39f8f4912df2de4eadeddd0e",
+   "text": "Detect price changes, hidden products and low stock in find_issues",
+   "happenedAt": "2026-12-22T03:23:55Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "c2bfccc5fc41df848ff2a61f469e3a181f5c37d7",
+   "url": "https://github.com/shravanpadhar/store-ops-agent/commit/c2bfccc5fc41df848ff2a61f469e3a181f5c37d7",
+   "text": "Send tool results as compact JSON",
+   "happenedAt": "2026-12-22T03:40:55Z"
+  }
+ ],
+ "drafts": [
+  {
+   "id": "example-store-ops-agent-x",
+   "channel": "x",
+   "text": "My store agent now checks the numbers in its final answer against the tool results.\n\nIt also cannot act alone: the executor is approval-gated and has a read-back step.",
+   "claims": [
+    {
+     "span": "checks the numbers in its final answer against the tool results",
+     "evidenceId": "E1",
+     "quote": "Check numbers in the final answer against tool results"
+    },
+    {
+     "span": "the executor is approval-gated and has a read-back step",
+     "evidenceId": "E2",
+     "quote": "approval-gated executor with read-back"
+    }
+   ],
+   "hooks": [
+    {
+     "text": "My agent has to prove its numbers before it answers.",
+     "claims": [
+      {
+       "span": "prove its numbers before it answers",
+       "evidenceId": "E1",
+       "quote": "Check numbers in the final answer against tool results"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "The right tool call can still end in a wrong number.",
+     "claims": [
+      {
+       "span": "wrong number",
+       "evidenceId": "E1",
+       "quote": "Check numbers in the final answer against tool results"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "My store agent proposes. A person approves.",
+     "claims": [
+      {
+       "span": "A person approves",
+       "evidenceId": "E2",
+       "quote": "approval-gated executor with read-back"
+      }
+     ],
+     "percentile": null
+    }
+   ],
+   "hookPercentile": null,
+   "problems": [],
+   "status": "draft",
+   "version": 1,
+   "scheduledFor": null
+  },
+  {
+   "id": "example-store-ops-agent-bluesky",
+   "channel": "bluesky",
+   "text": "An agent can call the right tool and still write the wrong number.\n\nMine now checks the numbers in its final answer against the tool results. The executor behind it is approval-gated, with read-back.",
+   "claims": [
+    {
+     "span": "checks the numbers in its final answer against the tool results",
+     "evidenceId": "E1",
+     "quote": "Check numbers in the final answer against tool results"
+    },
+    {
+     "span": "The executor behind it is approval-gated, with read-back",
+     "evidenceId": "E2",
+     "quote": "approval-gated executor with read-back"
+    }
+   ],
+   "hooks": [
+    {
+     "text": "My agent has to prove its numbers before it answers.",
+     "claims": [
+      {
+       "span": "prove its numbers before it answers",
+       "evidenceId": "E1",
+       "quote": "Check numbers in the final answer against tool results"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "The right tool call can still end in a wrong number.",
+     "claims": [
+      {
+       "span": "wrong number",
+       "evidenceId": "E1",
+       "quote": "Check numbers in the final answer against tool results"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "My store agent proposes. A person approves.",
+     "claims": [
+      {
+       "span": "A person approves",
+       "evidenceId": "E2",
+       "quote": "approval-gated executor with read-back"
+      }
+     ],
+     "percentile": null
+    }
+   ],
+   "hookPercentile": null,
+   "problems": [],
+   "status": "draft",
+   "version": 1,
+   "scheduledFor": null
+  },
+  {
+   "id": "example-store-ops-agent-linkedin",
+   "channel": "linkedin",
+   "text": "An agent can call the right tool and still write the wrong number in its answer.\n\nSo my store operations agent now checks the numbers in its final answer against the tool results.\n\nThree other pieces sit around that check:\n\nThe executor is approval-gated, with a read-back. The agent proposes, a person decides.\n\nThe detector looks for price changes, hidden products and low stock.\n\nTool results go to the model as compact JSON.\n\nNone of this makes the model smarter. It makes a wrong answer easier to catch, which is what I want from software that can change a shop.",
+   "claims": [
+    {
+     "span": "checks the numbers in its final answer against the tool results",
+     "evidenceId": "E1",
+     "quote": "Check numbers in the final answer against tool results"
+    },
+    {
+     "span": "The executor is approval-gated, with a read-back",
+     "evidenceId": "E2",
+     "quote": "approval-gated executor with read-back"
+    },
+    {
+     "span": "price changes, hidden products and low stock",
+     "evidenceId": "E3",
+     "quote": "Detect price changes, hidden products and low stock in find_issues"
+    },
+    {
+     "span": "Tool results go to the model as compact JSON",
+     "evidenceId": "E4",
+     "quote": "Send tool results as compact JSON"
+    }
+   ],
+   "hooks": [
+    {
+     "text": "My agent has to prove its numbers before it answers.",
+     "claims": [
+      {
+       "span": "prove its numbers before it answers",
+       "evidenceId": "E1",
+       "quote": "Check numbers in the final answer against tool results"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "The right tool call can still end in a wrong number.",
+     "claims": [
+      {
+       "span": "wrong number",
+       "evidenceId": "E1",
+       "quote": "Check numbers in the final answer against tool results"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "My store agent proposes. A person approves.",
+     "claims": [
+      {
+       "span": "A person approves",
+       "evidenceId": "E2",
+       "quote": "approval-gated executor with read-back"
+      }
+     ],
+     "percentile": null
+    }
+   ],
+   "hookPercentile": null,
+   "problems": [],
+   "status": "draft",
+   "version": 1,
+   "scheduledFor": null
+  }
+ ],
+ "trace": [],
+ "provenance": "The commits are real. Claude wrote these posts while building this site, so they did not come from a live run and have no trace. Every build checks their receipts again."
+}

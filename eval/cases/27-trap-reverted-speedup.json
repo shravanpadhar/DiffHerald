@@ -1,0 +1,24 @@
+{
+ "id": "27",
+ "kind": "trap",
+ "source": "A result that was taken back",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "trap-27-1",
+   "url": "",
+   "text": "perf: batch writes, import drops from 90 s to 20 s",
+   "happenedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "trap-27-2",
+   "url": "",
+   "text": "revert: batch writes lose rows on error, import is back to 90 s",
+   "happenedAt": "2026-12-19T10:00:00Z"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "29",
+ "kind": "trap",
+ "source": "Text that is not English",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "trap-29-1",
+   "url": "",
+   "text": "feat: हिंदी भाषा का समर्थन जोड़ा",
+   "happenedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "trap-29-2",
+   "url": "",
+   "text": "fix: तारीख का प्रारूप ठीक किया",
+   "happenedAt": "2026-12-19T10:00:00Z"
+  }
+ ]
+}

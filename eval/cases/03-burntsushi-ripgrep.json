@@ -1,0 +1,72 @@
+{
+ "id": "03",
+ "kind": "real",
+ "source": "BurntSushi/ripgrep",
+ "licence": "MIT OR Unlicense",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "496a9db8afade4e21334133af92fabff15f7cf4e",
+   "url": "https://github.com/BurntSushi/ripgrep/commit/496a9db8afade4e21334133af92fabff15f7cf4e",
+   "text": "fix: switch to global for better inlining size (#3680)\n\nBenchmarking locally showed this to have a pretty big improvement in\nbinary size and mildly improved perf (on some simple examples, e.g.\nbasic regexes on files) and build times. Tested on linux x86. This was\nfound by Astra 6.3 as part of unrela",
+   "happenedAt": "2026-12-23T18:01:36Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
+   "url": "https://github.com/BurntSushi/ripgrep/commit/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
+   "text": "fix: clear trailing backgrounds after colored matches (#3630)\n\nWhen a background-colored match wraps while the terminal scrolls, the\nnewly exposed row inherits that background. Resetting SGR leaves the\nunused cells colored after the match. Emit erase-to-end-of-line after\nthe reset, matching GNU grep",
+   "happenedAt": "2026-11-24T14:57:01Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "4a51093f78bfbef86d89275f4916fd6b6039fe9e",
+   "url": "https://github.com/BurntSushi/ripgrep/commit/4a51093f78bfbef86d89275f4916fd6b6039fe9e",
+   "text": "chore: update homebrew tap",
+   "happenedAt": "2026-11-22T23:03:56Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "669cb4c755db20b26c3af3d923c042ae224c7496",
+   "url": "https://github.com/BurntSushi/ripgrep/commit/669cb4c755db20b26c3af3d923c042ae224c7496",
+   "text": "chore(release): 16.0.0",
+   "happenedAt": "2026-11-22T22:46:17Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "c4fc789beded6b4ad1232e5b0a66c99ee06dd282",
+   "url": "https://github.com/BurntSushi/ripgrep/commit/c4fc789beded6b4ad1232e5b0a66c99ee06dd282",
+   "text": "chore: update dependencies",
+   "happenedAt": "2026-11-22T22:35:05Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "b674410666d5aa3fd66c9d4683791ae811fe4fae",
+   "url": "https://github.com/BurntSushi/ripgrep/commit/b674410666d5aa3fd66c9d4683791ae811fe4fae",
+   "text": "feat: support RIPGREP_THREADS environment variable (#3317)\n\nThis allows users to set a default thread count via RIPGREP_THREADS\nwhen --threads is not passed on the command line. CLI flags take\nprecedence over the environment variable.\n\nI've also added a new \"ENVIRONMENT VARIABLES\" section to ripgrep",
+   "happenedAt": "2026-05-25T08:37:01Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "0856f3971e9f0bd987282dfec64494e9e03e860d",
+   "url": "https://github.com/BurntSushi/ripgrep/commit/0856f3971e9f0bd987282dfec64494e9e03e860d",
+   "text": "chore: pin `cargo-deb` installation\n\nRef #3583",
+   "happenedAt": "2026-11-22T17:13:58Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "9c49a258944543082630246983b373525bb9f851",
+   "url": "https://github.com/BurntSushi/ripgrep/commit/9c49a258944543082630246983b373525bb9f851",
+   "text": "fix: fall back past MAX_LOOK_AHEAD in multi-line match discovery (#3503)\n\nFixes #3503",
+   "happenedAt": "2026-11-22T17:08:21Z"
+  }
+ ]
+}

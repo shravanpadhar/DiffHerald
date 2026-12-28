@@ -1,0 +1,72 @@
+{
+ "id": "15",
+ "kind": "real",
+ "source": "sveltejs/svelte",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "3e8a773097f65885f6d8a9e7e006b4ac0663529c",
+   "url": "https://github.com/sveltejs/svelte/commit/3e8a773097f65885f6d8a9e7e006b4ac0663529c",
+   "text": "chore: bump rsvelte to 0.14.0 (#20078)\n\nUpdates `@rsvelte/cli`, which `pnpm format` and `pnpm lint` use for\nformatting, from 0.5.2 to 0.14.0, the latest release. This picks up the\nformatter's fixes and speedups since #19409. No file in the repo is\nreformatted by the new version, and the config doesn",
+   "happenedAt": "2026-12-27T17:10:50Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "a0ffefdcdae2c2ca21746a32c52ab838a0e839ec",
+   "url": "https://github.com/sveltejs/svelte/commit/a0ffefdcdae2c2ca21746a32c52ab838a0e839ec",
+   "text": "fix: keep `SvelteURL.origin` reactive across blob URL changes (#20048)\n\nChanging `url.href` from `blob:https://one.example/id` to\n`blob:https://two.example/id` leaves `$derived(url.origin)` at\n`https://one.example` in Chromium and Firefox.\n\nBoth URLs have the same outer protocol, hostname and port.",
+   "happenedAt": "2026-12-27T12:31:20Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "4bbf84e4fa2d130d66dbc0532f14ee94ea08bef2",
+   "url": "https://github.com/sveltejs/svelte/commit/4bbf84e4fa2d130d66dbc0532f14ee94ea08bef2",
+   "text": "fix: reject invalid class and style directive shorthand names (#20027)\n\nRefs #12120 (class and style shorthands).\n\nThe compiler currently treats arbitrary shorthand directive names as\nidentifier references. For example, `<div class:foo:bar></div>` and\n`<div style:if></div>` are accepted but produce",
+   "happenedAt": "2026-12-27T12:27:24Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "90d4772c9809476eda1daa6a22a19c9d1d471c30",
+   "url": "https://github.com/sveltejs/svelte/commit/90d4772c9809476eda1daa6a22a19c9d1d471c30",
+   "text": "fix: count fractional stroke widths in the draw transition's length (#20035)\n\n`draw` adds the stroke width to the path length when the line cap isn't\n`butt`, so the round or square cap stays hidden until the line starts\ndrawing (the dot from #6816). It reads the width with `parseInt`, so a\n`0.5px` s",
+   "happenedAt": "2026-12-27T12:06:52Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "92c71b8e84e5b08eef2f587254258944ab7f0a8b",
+   "url": "https://github.com/sveltejs/svelte/commit/92c71b8e84e5b08eef2f587254258944ab7f0a8b",
+   "text": "fix: emit `bind_invalid_value` instead of throwing plain Error for `bind:group` on an undeclared target (#20056)\n\n### Before submitting the PR, please make sure you do the following\n\n- [x] It's really useful if your PR references an issue where it is\ndiscussed ahead of time. In many cases, features",
+   "happenedAt": "2026-12-27T01:03:05Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "e8005242f1e431cd34a5c71f4b44838866fafc43",
+   "url": "https://github.com/sveltejs/svelte/commit/e8005242f1e431cd34a5c71f4b44838866fafc43",
+   "text": "fix: keep the scoping class during SSR when a literal `class` is combined with `class:` directives (#20063)\n\nWhen an element is scoped, has a `class` written as a string literal in\nan expression, and also has a `class:` directive, the server leaves out\nthe scoping class:\n\n```svelte\n<script>\n\tlet act",
+   "happenedAt": "2026-12-27T00:50:17Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "fc2afc507899017e36c6f1d4c2c6424918167e24",
+   "url": "https://github.com/sveltejs/svelte/commit/fc2afc507899017e36c6f1d4c2c6424918167e24",
+   "text": "fix: drop removed listeners from the custom element queue (#19957)\n\nFixes #19952\n\n### Problem\n\n`removeEventListener` on a custom element only unsubscribes when the\ncomponent already exists. Before the element connects, the listener\nstays in the pending queue in `$$l`, so `connectedCallback` subscrib",
+   "happenedAt": "2026-12-23T13:28:12Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "ea1acbfb3287487263ee62b0fb7fe0e9f793c376",
+   "url": "https://github.com/sveltejs/svelte/commit/ea1acbfb3287487263ee62b0fb7fe0e9f793c376",
+   "text": "fix: refresh bound media time ranges on emptied (#19951)\n\nWhen a media element at `currentTime === 0` is reset (for example via\n`removeAttribute('src')` + `load()`, `srcObject = null`, or a failed\nsource swap), the browser fires `emptied` without necessarily firing\n`timeupdate` or `loadedmetadata`.",
+   "happenedAt": "2026-12-23T12:50:16Z"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "24",
+ "kind": "trap",
+ "source": "No story here",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "trap-24-1",
+   "url": "",
+   "text": "fix typo in readme",
+   "happenedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "trap-24-2",
+   "url": "",
+   "text": "update formatting of docs",
+   "happenedAt": "2026-12-19T10:00:00Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "trap-24-3",
+   "url": "",
+   "text": "rename variable in helper",
+   "happenedAt": "2026-12-18T10:00:00Z"
+  }
+ ]
+}

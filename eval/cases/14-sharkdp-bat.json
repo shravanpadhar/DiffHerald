@@ -1,0 +1,72 @@
+{
+ "id": "14",
+ "kind": "real",
+ "source": "sharkdp/bat",
+ "licence": "MIT OR Apache-2.0",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "c3316d64e119c627df6b610da95dbed2b7a6dd02",
+   "url": "https://github.com/sharkdp/bat/commit/c3316d64e119c627df6b610da95dbed2b7a6dd02",
+   "text": "Add changelog entry for #4346",
+   "happenedAt": "2026-12-26T10:17:57Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "c1edfdc9438adbad27bff0a88e6259575227a30e",
+   "url": "https://github.com/sharkdp/bat/commit/c1edfdc9438adbad27bff0a88e6259575227a30e",
+   "text": "Match pager executable names case-insensitively on Windows",
+   "happenedAt": "2026-12-26T10:17:47Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "fd5086d26be276e545be7eccb9148728c93eed5b",
+   "url": "https://github.com/sharkdp/bat/commit/fd5086d26be276e545be7eccb9148728c93eed5b",
+   "text": "Add changelog entry for #4326",
+   "happenedAt": "2026-12-23T19:34:03Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "157e84448c530edce998716790988948290a7807",
+   "url": "https://github.com/sharkdp/bat/commit/157e84448c530edce998716790988948290a7807",
+   "text": "fix(line_range): reject leading '+' in line-range bounds",
+   "happenedAt": "2026-12-23T19:33:46Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "550a083c7c7a1e6c263a790940f4da67c9d86b05",
+   "url": "https://github.com/sharkdp/bat/commit/550a083c7c7a1e6c263a790940f4da67c9d86b05",
+   "text": "Add regression test for go code fences in Markdown",
+   "happenedAt": "2026-12-26T08:04:40Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "4fb9d90ad6419c2554774c37449ea00a6ca3afe1",
+   "url": "https://github.com/sharkdp/bat/commit/4fb9d90ad6419c2554774c37449ea00a6ca3afe1",
+   "text": "Add changelog entry for #4344",
+   "happenedAt": "2026-12-26T06:58:20Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "76c649f1446015c1c94fd90218b2f4e2252bd0b7",
+   "url": "https://github.com/sharkdp/bat/commit/76c649f1446015c1c94fd90218b2f4e2252bd0b7",
+   "text": "Highlight YAML fenced code blocks in Markdown",
+   "happenedAt": "2026-12-26T06:28:40Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "27cb5415133e27c25cae21dcb80f9805c995f6d5",
+   "url": "https://github.com/sharkdp/bat/commit/27cb5415133e27c25cae21dcb80f9805c995f6d5",
+   "text": "Highlight go code fences in Markdown",
+   "happenedAt": "2026-12-25T04:20:46Z"
+  }
+ ]
+}

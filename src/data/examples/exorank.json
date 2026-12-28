@@ -1,0 +1,236 @@
+{
+ "id": "example-exorank",
+ "repo": "shravanpadhar/exorank",
+ "state": "done",
+ "errorCode": null,
+ "skippedCount": 0,
+ "createdAt": "2026-12-28T00:00:00.000Z",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "4920ed0f4444bd012b202348414f8a467902c102",
+   "url": "https://github.com/shravanpadhar/exorank/commit/4920ed0f4444bd012b202348414f8a467902c102",
+   "text": "feat: use the real Kaggle results; stop claiming a per-probability test hit rate\n\nThe prompt and candidate page said \"about N of 100 similar signals were real\nplanets\", which the test data does not support. Explanations generated with\nthat prompt are removed.",
+   "happenedAt": "2026-12-11T15:30:21Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "7a88a1eddee5b62926d612b0e2e0394cbbf8d730",
+   "url": "https://github.com/shravanpadhar/exorank/commit/7a88a1eddee5b62926d612b0e2e0394cbbf8d730",
+   "text": "fix: anchor the phone filter sheet to the bottom; give the phone scatter more height",
+   "happenedAt": "2026-12-11T11:13:06Z"
+  }
+ ],
+ "drafts": [
+  {
+   "id": "example-exorank-x",
+   "channel": "x",
+   "text": "I removed a claim from my own app.\n\nIt told people that \"about N of 100 similar signals were real planets\". The test data does not support that. The line is gone, and so are the explanations generated with that prompt.",
+   "claims": [
+    {
+     "span": "about N of 100 similar signals were real planets",
+     "evidenceId": "E1",
+     "quote": "about N of 100 similar signals were real planets"
+    },
+    {
+     "span": "The test data does not support that",
+     "evidenceId": "E1",
+     "quote": "which the test data does not support"
+    },
+    {
+     "span": "the explanations generated with that prompt",
+     "evidenceId": "E1",
+     "quote": "Explanations generated with\nthat prompt are removed"
+    }
+   ],
+   "hooks": [
+    {
+     "text": "I deleted the most convincing sentence in my app.",
+     "claims": [
+      {
+       "span": "deleted the most convincing sentence",
+       "evidenceId": "E1",
+       "quote": "stop claiming a per-probability test hit rate"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "\"About N of 100 signals were planets\" sounded good. My test data did not support it.",
+     "claims": [
+      {
+       "span": "About N of 100",
+       "evidenceId": "E1",
+       "quote": "about N of 100 similar signals were real planets"
+      },
+      {
+       "span": "My test data did not support it",
+       "evidenceId": "E1",
+       "quote": "which the test data does not support"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "My app claimed a hit rate the test data could not support.",
+     "claims": [
+      {
+       "span": "a hit rate the test data could not support",
+       "evidenceId": "E1",
+       "quote": "which the test data does not support"
+      }
+     ],
+     "percentile": null
+    }
+   ],
+   "hookPercentile": null,
+   "problems": [],
+   "status": "draft",
+   "version": 1,
+   "scheduledFor": null
+  },
+  {
+   "id": "example-exorank-bluesky",
+   "channel": "bluesky",
+   "text": "ExoRank used to say \"about N of 100 similar signals were real planets\".\n\nThe test data does not support that, so I took it out, along with the explanations generated with that prompt.",
+   "claims": [
+    {
+     "span": "about N of 100 similar signals were real planets",
+     "evidenceId": "E1",
+     "quote": "about N of 100 similar signals were real planets"
+    },
+    {
+     "span": "The test data does not support that",
+     "evidenceId": "E1",
+     "quote": "which the test data does not support"
+    },
+    {
+     "span": "the explanations generated with that prompt",
+     "evidenceId": "E1",
+     "quote": "Explanations generated with\nthat prompt are removed"
+    }
+   ],
+   "hooks": [
+    {
+     "text": "I deleted the most convincing sentence in my app.",
+     "claims": [
+      {
+       "span": "deleted the most convincing sentence",
+       "evidenceId": "E1",
+       "quote": "stop claiming a per-probability test hit rate"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "\"About N of 100 signals were planets\" sounded good. My test data did not support it.",
+     "claims": [
+      {
+       "span": "About N of 100",
+       "evidenceId": "E1",
+       "quote": "about N of 100 similar signals were real planets"
+      },
+      {
+       "span": "My test data did not support it",
+       "evidenceId": "E1",
+       "quote": "which the test data does not support"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "My app claimed a hit rate the test data could not support.",
+     "claims": [
+      {
+       "span": "a hit rate the test data could not support",
+       "evidenceId": "E1",
+       "quote": "which the test data does not support"
+      }
+     ],
+     "percentile": null
+    }
+   ],
+   "hookPercentile": null,
+   "problems": [],
+   "status": "draft",
+   "version": 1,
+   "scheduledFor": null
+  },
+  {
+   "id": "example-exorank-linkedin",
+   "channel": "linkedin",
+   "text": "I removed a claim from my own app this month.\n\nExoRank ranks signals that might be planets. Its candidate page and its prompt both said \"about N of 100 similar signals were real planets\".\n\nIt read well. It was also wrong to say: the test data does not support a hit rate for each probability.\n\nSo the sentence is gone from the page and from the prompt. I also removed the explanations generated with that prompt, because they came from it.\n\nThe page now uses the real Kaggle results instead.\n\nA friendly sentence with a number in it is still a claim. If the data cannot back it, it should not be on the page.",
+   "claims": [
+    {
+     "span": "about N of 100 similar signals were real planets",
+     "evidenceId": "E1",
+     "quote": "about N of 100 similar signals were real planets"
+    },
+    {
+     "span": "the test data does not support a hit rate for each probability",
+     "evidenceId": "E1",
+     "quote": "which the test data does not support"
+    },
+    {
+     "span": "removed the explanations generated with that prompt",
+     "evidenceId": "E1",
+     "quote": "Explanations generated with\nthat prompt are removed"
+    },
+    {
+     "span": "uses the real Kaggle results",
+     "evidenceId": "E1",
+     "quote": "use the real Kaggle results"
+    }
+   ],
+   "hooks": [
+    {
+     "text": "I deleted the most convincing sentence in my app.",
+     "claims": [
+      {
+       "span": "deleted the most convincing sentence",
+       "evidenceId": "E1",
+       "quote": "stop claiming a per-probability test hit rate"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "\"About N of 100 signals were planets\" sounded good. My test data did not support it.",
+     "claims": [
+      {
+       "span": "About N of 100",
+       "evidenceId": "E1",
+       "quote": "about N of 100 similar signals were real planets"
+      },
+      {
+       "span": "My test data did not support it",
+       "evidenceId": "E1",
+       "quote": "which the test data does not support"
+      }
+     ],
+     "percentile": null
+    },
+    {
+     "text": "My app claimed a hit rate the test data could not support.",
+     "claims": [
+      {
+       "span": "a hit rate the test data could not support",
+       "evidenceId": "E1",
+       "quote": "which the test data does not support"
+      }
+     ],
+     "percentile": null
+    }
+   ],
+   "hookPercentile": null,
+   "problems": [],
+   "status": "draft",
+   "version": 1,
+   "scheduledFor": null
+  }
+ ],
+ "trace": [],
+ "provenance": "The commits are real. Claude wrote these posts while building this site, so they did not come from a live run and have no trace. Every build checks their receipts again."
+}

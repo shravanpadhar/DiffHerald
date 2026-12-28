@@ -1,0 +1,72 @@
+{
+ "id": "07",
+ "kind": "real",
+ "source": "fastapi/fastapi",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "23a267adf70cb81d31e1002636b0b8ae149faea7",
+   "url": "https://github.com/fastapi/fastapi/commit/23a267adf70cb81d31e1002636b0b8ae149faea7",
+   "text": "🐛 Validate individual request parameters using Pydantic's string mode (#17043)",
+   "happenedAt": "2026-12-27T20:27:19Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "c17677c7fc1313d45349d60ac2bb9c6b269d0186",
+   "url": "https://github.com/fastapi/fastapi/commit/c17677c7fc1313d45349d60ac2bb9c6b269d0186",
+   "text": "✨ Add MCP support with `app.mcp()` and FastMCP (#17036)",
+   "happenedAt": "2026-12-27T12:36:07Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "aed033b1367da970c60194cf6eb90367c76378fa",
+   "url": "https://github.com/fastapi/fastapi/commit/aed033b1367da970c60194cf6eb90367c76378fa",
+   "text": "📝 Add `rel=\"sponsored\"` to paid links in the docs (#17020)",
+   "happenedAt": "2026-12-25T13:40:59Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "553533a31df9874ec7ac9b5e4c2a65df44d568cb",
+   "url": "https://github.com/fastapi/fastapi/commit/553533a31df9874ec7ac9b5e4c2a65df44d568cb",
+   "text": "👷 Run routing benchmarks in CodSpeed memory mode (#17019)",
+   "happenedAt": "2026-12-25T13:05:33Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "38c26fb20810e69b32be9fe70eb672b4a1a8cf31",
+   "url": "https://github.com/fastapi/fastapi/commit/38c26fb20810e69b32be9fe70eb672b4a1a8cf31",
+   "text": "👷 Exclude allocation time from CodSpeed CPU Simulation (#17017)",
+   "happenedAt": "2026-12-25T12:19:05Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "def051ef7a584b621b0c6eae29154e00ad739af7",
+   "url": "https://github.com/fastapi/fastapi/commit/def051ef7a584b621b0c6eae29154e00ad739af7",
+   "text": "👷 Add routing benchmarks for 404s within matching prefixes (#17016)",
+   "happenedAt": "2026-12-25T09:50:08Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "4ad9d2e91d5df76e11020ba060f33e79d1798923",
+   "url": "https://github.com/fastapi/fastapi/commit/4ad9d2e91d5df76e11020ba060f33e79d1798923",
+   "text": "⚡️ Speed up route cache invalidation for included routers (#17015)",
+   "happenedAt": "2026-12-25T09:31:32Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "a59ef18aee0343a5eedf3a14a66a666db330247c",
+   "url": "https://github.com/fastapi/fastapi/commit/a59ef18aee0343a5eedf3a14a66a666db330247c",
+   "text": "⚡️ Build included route handlers on demand (#17011)",
+   "happenedAt": "2026-12-25T08:48:47Z"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "20",
+ "kind": "real",
+ "source": "vuejs/core",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "79fb253e7fc416c8d38f2473cec57aa9527a74df",
+   "url": "https://github.com/vuejs/core/commit/79fb253e7fc416c8d38f2473cec57aa9527a74df",
+   "text": "fix(compiler-sfc): keep loop body variables out of the loop header in props destructure (#16871)",
+   "happenedAt": "2026-12-28T00:40:18Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "2f58b13776679d67f1de87f45e148d72ea73ef9e",
+   "url": "https://github.com/vuejs/core/commit/2f58b13776679d67f1de87f45e148d72ea73ef9e",
+   "text": "perf(compiler-core): use indexOf to find newlines in advancePositionWithMutation (#16849)\n\nSearch for successive line feeds and ignore matches outside the requested range. Test empty ranges and ranges ending immediately before and after a newline.",
+   "happenedAt": "2026-12-26T00:34:35Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "20e2eef27b04b2a2195c8cadffd3f7b00631512d",
+   "url": "https://github.com/vuejs/core/commit/20e2eef27b04b2a2195c8cadffd3f7b00631512d",
+   "text": "chore(ci): allowlist ValentinYoushkevich in AgentScan",
+   "happenedAt": "2026-12-25T09:29:09Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "b5448f0c6a6deac5307b09e012aeb035f277004f",
+   "url": "https://github.com/vuejs/core/commit/b5448f0c6a6deac5307b09e012aeb035f277004f",
+   "text": "fix(compiler-ssr): disable v-memo on v-for in ssr vdom fallback branch (#16844)",
+   "happenedAt": "2026-12-25T05:48:23Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "b63c143b2cb1ebd16dec85aecd14e7a55a9d75b2",
+   "url": "https://github.com/vuejs/core/commit/b63c143b2cb1ebd16dec85aecd14e7a55a9d75b2",
+   "text": "fix(transition): avoid false warning for component with Suspense root (#16843)",
+   "happenedAt": "2026-12-25T05:46:22Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "aa89ef1e779282c964e5e58245a6747da9a5d304",
+   "url": "https://github.com/vuejs/core/commit/aa89ef1e779282c964e5e58245a6747da9a5d304",
+   "text": "perf(reactivity): avoid redundant flag and receiver lookups in proxy hot paths (#16840)",
+   "happenedAt": "2026-12-25T03:20:23Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "cb2be66e95121a26a3ed27eda0810cd397b95ac5",
+   "url": "https://github.com/vuejs/core/commit/cb2be66e95121a26a3ed27eda0810cd397b95ac5",
+   "text": "perf(runtime-core): binary-search instance pre jobs in flushPreFlushCbs (#16816)",
+   "happenedAt": "2026-12-24T06:40:07Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "234a19164275a60475d27217b86362df207c93ee",
+   "url": "https://github.com/vuejs/core/commit/234a19164275a60475d27217b86362df207c93ee",
+   "text": "perf(runtime-core): skip reactive proxy writes for unchanged props in updateProps (#16815)",
+   "happenedAt": "2026-12-24T06:39:03Z"
+  }
+ ]
+}

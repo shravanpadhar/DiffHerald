@@ -1,0 +1,72 @@
+{
+ "id": "16",
+ "kind": "real",
+ "source": "tailwindlabs/tailwindcss",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "e4b450a299a89f34f242425cc301c6c844de3ce2",
+   "url": "https://github.com/tailwindlabs/tailwindcss/commit/e4b450a299a89f34f242425cc301c6c844de3ce2",
+   "text": "Ignore arbitrary properties with an invalid leading dash (#20813)\n\n## Summary\n\n#20654 reports this for v3, and v4 has the same problem. An arbitrary\nproperty can start with a `-` no matter what follows it, so a candidate\nlike `[-:T]` is parsed and generates:\n\n```css\n.\\[-\\:T\\] {\n  -: T;\n}\n```\n\n`-` is",
+   "happenedAt": "2026-12-09T17:26:37Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "64baa1d7df34e7591fc865f93c2d0d6900a5e5ef",
+   "url": "https://github.com/tailwindlabs/tailwindcss/commit/64baa1d7df34e7591fc865f93c2d0d6900a5e5ef",
+   "text": "perf(@tailwindcss/vite): avoid recompiling identical CSS twice in Vite multi-environment builds (#20810)\n\n## Summary\n\nFixes #20808. In Vite multi-environment production builds (e.g.\nSvelteKit SSR + client), `@tailwindcss/vite:generate:build` transformed\nthe same CSS files once per environment, runni",
+   "happenedAt": "2026-12-08T12:15:09Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "439635becb044f2d42a3a6efa232649aa0abb80e",
+   "url": "https://github.com/tailwindlabs/tailwindcss/commit/439635becb044f2d42a3a6efa232649aa0abb80e",
+   "text": "Preserve query strings and fragments when rebasing asset URLs (#20803)\n\n## Summary\n\nWhen Tailwind inlines `components/hero.css`, rebasing this asset URL\nchanges `https://` to `https:/` in the query and `#sprite//mark` to\n`#sprite/mark` in the fragment.\n\n```css\n/* app.css */\n@import \"./components/her",
+   "happenedAt": "2026-12-07T17:20:47Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "77c5487191e9cecee027db8ff536b9d9050a3d09",
+   "url": "https://github.com/tailwindlabs/tailwindcss/commit/77c5487191e9cecee027db8ff536b9d9050a3d09",
+   "text": "Migrate PostCSS configs that quote the `tailwindcss` plugin name (#20807)\n\n## Summary\n\n`@tailwindcss/upgrade` skips a JS PostCSS config when the `tailwindcss`\nkey is quoted, for example:\n\n```js\nmodule.exports = {\n  plugins: {\n    \"postcss-import\": {},\n    \"tailwindcss\": {},\n    \"autoprefixer\": {},",
+   "happenedAt": "2026-12-07T16:53:04Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "c39dc2f909552cf5ac3b342500907f0e2179facb",
+   "url": "https://github.com/tailwindlabs/tailwindcss/commit/c39dc2f909552cf5ac3b342500907f0e2179facb",
+   "text": "Don't print `undefined` when a value or selector ends with a backslash (#20805)\n\n## Summary\n\n`value-parser.ts` and `selector-parser.ts` consume an escape with\n`input[i] + input[i + 1]`. When the `\\` is the last character of the\ninput, `input[i + 1]` is `undefined`, and the concatenation appends the",
+   "happenedAt": "2026-12-07T16:24:45Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "065131c85131f4d8ee6566a94fddbae0b63a2fe8",
+   "url": "https://github.com/tailwindlabs/tailwindcss/commit/065131c85131f4d8ee6566a94fddbae0b63a2fe8",
+   "text": "Watch files that a full rebuild adds in `@tailwindcss/postcss` (#20763)\n\nThis PR fixes an issue where `@tailwindcss/postcss` doesn't watch a file\nthat a full rebuild finds for the first time, like a new `@import`,\n`@config` or `@plugin`.\n\nOn a full rebuild, the plugin reported the `dependency` messa",
+   "happenedAt": "2026-12-04T16:54:02Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "361127d1fc33e5d970b630ebd0b414c64e10697b",
+   "url": "https://github.com/tailwindlabs/tailwindcss/commit/361127d1fc33e5d970b630ebd0b414c64e10697b",
+   "text": "Watch files that a full rebuild adds in `@tailwindcss/webpack` and `@tailwindcss/turbopack` (#20762)\n\nThis PR fixes watch mode in `@tailwindcss/webpack` and\n`@tailwindcss/turbopack` for files that a CSS file starts to depend on,\nlike a new `@import`, `@config` or `@plugin`.\n\n## Problem\n\nThe loaders",
+   "happenedAt": "2026-12-04T16:43:18Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "87686090d9fce72e0cb64fbcf9d4fb33766410ce",
+   "url": "https://github.com/tailwindlabs/tailwindcss/commit/87686090d9fce72e0cb64fbcf9d4fb33766410ce",
+   "text": "Return selectors for `before:` and `after:` in `getVariants()` (#20795)\n\n> [!NOTE]\n> The bug this PR fixes: the `before:` and `after:` variants are not\nsuggested in IntelliSense. This PR makes sure that they are.\n>\n> <sub>Sent by an AI assistant on behalf of @RobinMalfait.</sub>\n\n---\n\n## Summary\n\n`g",
+   "happenedAt": "2026-12-04T15:21:51Z"
+  }
+ ]
+}

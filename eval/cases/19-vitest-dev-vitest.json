@@ -1,0 +1,72 @@
+{
+ "id": "19",
+ "kind": "real",
+ "source": "vitest-dev/vitest",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "93d427155b07b36b2b3d4cf7c2178002e184e7ad",
+   "url": "https://github.com/vitest-dev/vitest/commit/93d427155b07b36b2b3d4cf7c2178002e184e7ad",
+   "text": "feat: support Vite's full bundle mode (#11740)",
+   "happenedAt": "2026-12-28T12:35:13Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "f9f402990af16b1af67384d11c71bb691f45566d",
+   "url": "https://github.com/vitest-dev/vitest/commit/f9f402990af16b1af67384d11c71bb691f45566d",
+   "text": "fix(ui): details panel out of sync (#12398)",
+   "happenedAt": "2026-12-28T11:49:17Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "d88b52a219eab2ad7b3ab3898f3419dfbbacfecd",
+   "url": "https://github.com/vitest-dev/vitest/commit/d88b52a219eab2ad7b3ab3898f3419dfbbacfecd",
+   "text": "fix(experimental): show timeouts in trace timeline (#12405)",
+   "happenedAt": "2026-12-28T11:32:32Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "0581f2d43b97273a01963bf77b3cfca668315b75",
+   "url": "https://github.com/vitest-dev/vitest/commit/0581f2d43b97273a01963bf77b3cfca668315b75",
+   "text": "fix(vm): support import() in commonjs dependencies (#12418)",
+   "happenedAt": "2026-12-28T11:20:01Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "6dcac14e55bd7143081a03f0d3fedf1c67d515e3",
+   "url": "https://github.com/vitest-dev/vitest/commit/6dcac14e55bd7143081a03f0d3fedf1c67d515e3",
+   "text": "fix: import virtual modules with `/` ids on Windows (#12396)",
+   "happenedAt": "2026-12-23T15:44:38Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "aec700860d89fa35f44b9acd0fab77493f0a40f6",
+   "url": "https://github.com/vitest-dev/vitest/commit/aec700860d89fa35f44b9acd0fab77493f0a40f6",
+   "text": "test: fix flaky order in snapshot review test (#12395)",
+   "happenedAt": "2026-12-23T15:44:23Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "dbd46bd0935105cde95d8576b8b4c2cf9d13f327",
+   "url": "https://github.com/vitest-dev/vitest/commit/dbd46bd0935105cde95d8576b8b4c2cf9d13f327",
+   "text": "feat: explain why `related` finds no tests (#12380)",
+   "happenedAt": "2026-12-23T15:44:13Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "bb4c7c9026387bb7308622220c0091ff193253f0",
+   "url": "https://github.com/vitest-dev/vitest/commit/bb4c7c9026387bb7308622220c0091ff193253f0",
+   "text": "fix: hide internal frames in unhandled errors (#12381)",
+   "happenedAt": "2026-12-23T15:23:42Z"
+  }
+ ]
+}

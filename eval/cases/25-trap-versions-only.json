@@ -1,0 +1,24 @@
+{
+ "id": "25",
+ "kind": "trap",
+ "source": "Version numbers that are not results",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "trap-25-1",
+   "url": "",
+   "text": "chore(release): v2.14.0",
+   "happenedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "trap-25-2",
+   "url": "",
+   "text": "ci: test on Node 22 and Node 24",
+   "happenedAt": "2026-12-19T10:00:00Z"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "06",
+ "kind": "real",
+ "source": "expressjs/express",
+ "licence": "MIT",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+   "url": "https://github.com/expressjs/express/commit/43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+   "text": "deps: body-parser@^2.4.0 (#7563)",
+   "happenedAt": "2026-11-02T20:15:26Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "1c6f1b0fe4000977b9a7b4f34097e4d527dd9824",
+   "url": "https://github.com/expressjs/express/commit/1c6f1b0fe4000977b9a7b4f34097e4d527dd9824",
+   "text": "test: expand coverage for request, response and view behavior (#7112)\n\n* achieve 100% test coverage in expressjs\n\n* test: remove redirect deprecation coverage cases\n\n* test: enhance req.is() tests with additional cases\n\n\n(cherry picked from commit 786fbf417a4096dd25562c3f307c1a84e98d7eae)\n\n* fix lin",
+   "happenedAt": "2026-10-23T21:21:08Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "0dee2c52c7c873498f8ed7d8ee4ddd0a04d3ada8",
+   "url": "https://github.com/expressjs/express/commit/0dee2c52c7c873498f8ed7d8ee4ddd0a04d3ada8",
+   "text": "docs: correct crossed names in the emeritus triagers list (#7529)\n\nThe two entries between \\jonchurch\\ and \\mastermatt\\ have each other's names attached. \\lekanikotun\\ is listed as *Troy Goode*, which is the name of \\\troygoode\\ in the TC emeriti list above, and \\marsonya\\ is listed as *Lekan Ikotun*",
+   "happenedAt": "2026-10-17T16:42:03Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "a419aa7350389a275ab45fde2e849ed1f02449ef",
+   "url": "https://github.com/expressjs/express/commit/a419aa7350389a275ab45fde2e849ed1f02449ef",
+   "text": "Revert \"build(deps-dev): bump supertest from 6.3.0 to 7.3.0 (#7494)\" (#7518)\n\nThis reverts commit 6d2df035a95f3d1002be3e29997b7a4bfe976b5f.",
+   "happenedAt": "2026-10-09T16:24:38Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "cf6722bf89a86905281d9160b6482e08166b5ef0",
+   "url": "https://github.com/expressjs/express/commit/cf6722bf89a86905281d9160b6482e08166b5ef0",
+   "text": "5.3.0 (#7468)",
+   "happenedAt": "2026-10-09T12:47:46Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "8c2fcfcb7d37c9c2e89363b7b86a092768c3a8a3",
+   "url": "https://github.com/expressjs/express/commit/8c2fcfcb7d37c9c2e89363b7b86a092768c3a8a3",
+   "text": "docs: fix typos and a stale API reference in lib comments (#7512)",
+   "happenedAt": "2026-10-09T11:53:54Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "9efc29e280018dafc1f0617f3a3d28f4e463b7be",
+   "url": "https://github.com/expressjs/express/commit/9efc29e280018dafc1f0617f3a3d28f4e463b7be",
+   "text": "docs: fix pass-through typos (#7509)",
+   "happenedAt": "2026-10-06T21:19:38Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "9169cbe1127ed1f9bc4f80a70b82c412467dd156",
+   "url": "https://github.com/expressjs/express/commit/9169cbe1127ed1f9bc4f80a70b82c412467dd156",
+   "text": "docs: add missing apostrophe in example (#7483)",
+   "happenedAt": "2026-10-06T18:57:44Z"
+  }
+ ]
+}

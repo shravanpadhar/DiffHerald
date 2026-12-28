@@ -1,0 +1,72 @@
+{
+ "id": "10",
+ "kind": "real",
+ "source": "pallets/flask",
+ "licence": "BSD-3-Clause",
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "commit",
+   "externalId": "bfc8f983871dcadf0492578d9ab72d951b34c19c",
+   "url": "https://github.com/pallets/flask/commit/bfc8f983871dcadf0492578d9ab72d951b34c19c",
+   "text": "add `versionchanged` for ctx signature change",
+   "happenedAt": "2026-10-30T15:03:23Z"
+  },
+  {
+   "id": "E2",
+   "kind": "commit",
+   "externalId": "d04a0c15a83c78186cf31dc5d226b3110321b9e5",
+   "url": "https://github.com/pallets/flask/commit/d04a0c15a83c78186cf31dc5d226b3110321b9e5",
+   "text": "fix example typo",
+   "happenedAt": "2026-10-30T14:47:20Z"
+  },
+  {
+   "id": "E3",
+   "kind": "commit",
+   "externalId": "f2ef7a553e800989f5e7c4ed4487dfd011c6dd40",
+   "url": "https://github.com/pallets/flask/commit/f2ef7a553e800989f5e7c4ed4487dfd011c6dd40",
+   "text": "werkzeug 3.2 compat",
+   "happenedAt": "2026-10-30T14:45:34Z"
+  },
+  {
+   "id": "E4",
+   "kind": "commit",
+   "externalId": "7689f98403e2c0b0bc8d1031e60f8cff2620e86a",
+   "url": "https://github.com/pallets/flask/commit/7689f98403e2c0b0bc8d1031e60f8cff2620e86a",
+   "text": "drop support for Python 3.10",
+   "happenedAt": "2026-10-07T13:47:14Z"
+  },
+  {
+   "id": "E5",
+   "kind": "commit",
+   "externalId": "d73fa1cdcbd8b1465c151db8924ba58b1dd14e35",
+   "url": "https://github.com/pallets/flask/commit/d73fa1cdcbd8b1465c151db8924ba58b1dd14e35",
+   "text": "fix docs ref",
+   "happenedAt": "2026-09-08T16:40:33Z"
+  },
+  {
+   "id": "E6",
+   "kind": "commit",
+   "externalId": "d318b683471101618febed18996405ad26462110",
+   "url": "https://github.com/pallets/flask/commit/d318b683471101618febed18996405ad26462110",
+   "text": "explain seek",
+   "happenedAt": "2026-08-16T18:35:31Z"
+  },
+  {
+   "id": "E7",
+   "kind": "commit",
+   "externalId": "2a8a38b051fc248865730bf3511bf2e2ea325e81",
+   "url": "https://github.com/pallets/flask/commit/2a8a38b051fc248865730bf3511bf2e2ea325e81",
+   "text": "support query in methodview",
+   "happenedAt": "2026-08-11T22:32:49Z"
+  },
+  {
+   "id": "E8",
+   "kind": "commit",
+   "externalId": "89992954ec71b594b1b911f98977cdc8ad46a057",
+   "url": "https://github.com/pallets/flask/commit/89992954ec71b594b1b911f98977cdc8ad46a057",
+   "text": "add app.query route decorator",
+   "happenedAt": "2026-08-11T20:15:18Z"
+  }
+ ]
+}
